@@ -169,7 +169,7 @@ def footer_lalita(y: int) -> str:
     <text x="960" y="{y+70}" fill="{C["olive"]}" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="1.5">DANH MỤC CHÍNH</text>
     <text x="960" y="{y+98}" fill="#FFFFFF" font-family="{FONT}" font-size="13">3D Models · 3D Scenes · Textures</text>
     <text x="960" y="{y+126}" fill="#FFFFFF" font-family="{FONT}" font-size="13">Gói Thành Viên · Blog &amp; SEO</text>
-    <text x="960" y="{y+162}" fill="#666666" font-family="{FONT}" font-size="10" letter-spacing="1">© 2026 SALE3D · LALITA ARCHITECTURAL SYSTEM</text>
+    <text x="960" y="{y+162}" fill="{C["olive"]}" font-family="{FONT}" font-size="10.5" font-weight="600" letter-spacing="1.2">© 2026 SALE3D · DESIGN BY MAYYTECH</text>
 
     <rect x="1320" y="{y+139}" width="56" height="55" fill="{C["olive"]}"/>
     <text x="1348" y="{y+171}" text-anchor="middle" fill="#FFFFFF" font-family="{FONT}" font-size="11" font-weight="700" letter-spacing="1">UP</text>
@@ -780,7 +780,7 @@ def build_07_admin():
     {"".join(nav_svg)}
     <line x1="28" y1="860" x2="212" y2="860" stroke="#2E2E2E"/>
     <text x="28" y="894" fill="#FFFFFF" font-family="{FONT}" font-size="12" font-weight="600">Quản trị viên</text>
-    <text x="28" y="914" fill="#888888" font-family="{FONT}" font-size="11">admin@sale3d.vn</text>
+    <text x="28" y="914" fill="{C["olive"]}" font-family="{FONT}" font-size="10.5" font-weight="600" letter-spacing="0.8">DESIGN BY MAYYTECH</text>
   </g>
 
   <!-- Main Workspace -->

@@ -13,7 +13,7 @@
     <rect x="0" y="128" width="240" height="40" fill="#2A2A2A"/><rect x="0" y="128" width="3" height="40" fill="#A6A182"/><text x="28" y="153" fill="#FFFFFF" font-family="Lexend" font-size="12.5" font-weight="600">Tổng quan &amp; Doanh thu</text><text x="28" y="197" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Kho 150.000 Model</text><text x="28" y="241" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Nhập hàng loạt CSV</text><text x="28" y="285" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Đơn hàng SePay / PayPal</text><text x="28" y="329" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Quản lý Gói thành viên</text><text x="28" y="373" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Blog &amp; SEO Sitemap</text><text x="28" y="417" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Cài đặt hệ thống</text>
     <line x1="28" y1="860" x2="212" y2="860" stroke="#2E2E2E"/>
     <text x="28" y="894" fill="#FFFFFF" font-family="Lexend" font-size="12" font-weight="600">Quản trị viên</text>
-    <text x="28" y="914" fill="#888888" font-family="Lexend" font-size="11">admin@sale3d.vn</text>
+    <text x="28" y="914" fill="#A6A182" font-family="Lexend" font-size="10.5" font-weight="600" letter-spacing="0.8">DESIGN BY MAYYTECH</text>
   </g>
 
   <!-- Main Workspace -->
