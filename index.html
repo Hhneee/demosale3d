@@ -3,65 +3,157 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SALE3D — Thư Viện 150.000+ Model 3D Kiến Trúc &amp; Nội Thất</title>
+  <title>SALE3D — UI/UX Demo Showcase (150.000+ Model 3D)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; border-radius: 0 !important; }
+    body {
+      margin: 0;
+      background: #1B1B1B;
+      color: #FFFFFF;
+      font-family: 'Lexend', sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #000000;
+      border-bottom: 1px solid #2E2E2E;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+    }
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      background: #A6A182;
+      display: inline-block;
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: #1B1B1B;
+      color: #CCCCCC;
+      border: 1px solid #2E2E2E;
+      padding: 8px 14px;
+      font-family: 'Lexend', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { border-color: #A6A182; color: #FFFFFF; }
+    .tab-btn.active {
+      background: #A6A182;
+      color: #FFFFFF;
+      border-color: #A6A182;
+    }
+    .badge-preview {
+      border: 1px solid #2E2E2E;
+      color: #A6A182;
+      padding: 6px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    .stage {
+      flex: 1;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      background: #212121;
+    }
+    .frame-wrap {
+      width: 100%;
+      max-width: 1440px;
+      background: #F8F8F8;
+      border: 1px solid #333333;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .frame-wrap svg, .frame-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
 </head>
-<body>
-  <div class="grid-bg" aria-hidden="true">
-    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-  </div>
+<body oncontextmenu="return false;" ondragstart="return false;">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <span>SALE3D · UI/UX DEMO</span>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="badge-preview">DESIGN BY MAYYTECH · BẢN XEM TRƯỚC</div>
+  </header>
 
-  <div class="site-shell">
-    <header class="header">
-      <div class="header-inner">
-        <div class="brand" onclick="go('home')">
-          <div class="brand-box">3D</div>
-          <div>
-            <div class="brand-title">SALE3D</div>
-            <div class="brand-sub">INTERIOR &amp; 3D ASSETS</div>
-          </div>
-        </div>
+  <main class="stage">
+    <div class="frame-wrap" id="svgStage"></div>
+  </main>
 
-        <nav class="nav" id="headerNav"></nav>
+  <script>
+    const SCREENS = [
+      { id: '01', label: '01. Trang chủ', file: 'figma-svgs/01-homepage-lalita-studio.svg' },
+      { id: '02', label: '02. Thư viện 150K', file: 'figma-svgs/02-catalog-filters.svg' },
+      { id: '03', label: '03. Chi tiết Model', file: 'figma-svgs/03-model-detail.svg' },
+      { id: '04', label: '04. Tài khoản & Tải', file: 'figma-svgs/04-user-workspace-downloads.svg' },
+      { id: '05', label: '05. Giỏ hàng & SePay', file: 'figma-svgs/05-cart-checkout-sepay.svg' },
+      { id: '06', label: '06. Gói thành viên', file: 'figma-svgs/06-membership-plans.svg' },
+      { id: '07', label: '07. Admin & CSV', file: 'figma-svgs/07-admin-earnings-csv.svg' },
+    ];
 
-        <div class="header-actions">
-          <button class="btn-cart" id="cartBtn" onclick="go('cart')">GIỎ HÀNG (2)</button>
-          <div class="divider-v"></div>
-          <button class="btn-dark" onclick="go('account')">TÀI KHOẢN</button>
-        </div>
-      </div>
-    </header>
+    const tabsEl = document.getElementById('tabs');
+    const stageEl = document.getElementById('svgStage');
 
-    <main id="app" style="flex:1;"></main>
+    async function selectScreen(s) {
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.id === s.id);
+      });
+      history.replaceState(null, '', '#' + s.id);
+      try {
+        const res = await fetch(s.file);
+        const svgText = await res.text();
+        stageEl.innerHTML = svgText;
+      } catch {
+        stageEl.innerHTML = `<img src="${s.file}" alt="${s.label}" />`;
+      }
+    }
 
-    <footer class="footer">
-      <div class="footer-inner">
-        <div>
-          <div style="color:#FFFFFF;font-size:18px;font-weight:700;letter-spacing:2px;margin-bottom:8px;">SALE3D</div>
-          <div style="color:#A6A182;font-size:11px;font-weight:600;letter-spacing:1.2px;margin-bottom:14px;">150.000+ MODEL 3D CHUẨN TỶ LỆ</div>
-          <div style="color:#888888;font-size:12px;">Thư viện dành riêng cho kiến trúc sư và designer 3ds Max, SketchUp.</div>
-        </div>
-        <div>
-          <div style="color:#A6A182;font-size:11px;font-weight:600;letter-spacing:1.5px;margin-bottom:12px;">THANH TOÁN TỰ ĐỘNG</div>
-          <div style="color:#FFFFFF;font-size:13.5px;margin-bottom:8px;">SePay VietQR (1–2 phút)</div>
-          <div style="color:#FFFFFF;font-size:13.5px;margin-bottom:12px;">PayPal Quốc Tế (USD)</div>
-          <div style="color:#888888;font-size:11.5px;">Hỗ trợ: Zalo 0775 537 889</div>
-        </div>
-        <div>
-          <div style="color:#A6A182;font-size:11px;font-weight:600;letter-spacing:1.5px;margin-bottom:12px;">DANH MỤC CHÍNH</div>
-          <div style="color:#FFFFFF;font-size:13px;margin-bottom:8px;">3D Models · 3D Scenes · Textures</div>
-          <div style="color:#FFFFFF;font-size:13px;margin-bottom:16px;">Gói Thành Viên · Admin CSV</div>
-          <div style="color:#A6A182;font-size:11px;font-weight:600;letter-spacing:1.2px;">© 2026 SALE3D · DESIGN BY MAYYTECH</div>
-        </div>
-        <button class="up-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">UP</button>
-      </div>
-    </footer>
-  </div>
+    SCREENS.forEach(s => {
+      const btn = document.createElement('button');
+      btn.className = 'tab-btn';
+      btn.dataset.id = s.id;
+      btn.textContent = s.label;
+      btn.onclick = () => selectScreen(s);
+      tabsEl.appendChild(btn);
+    });
 
-  <div id="toast" class="toast"></div>
-  <script src="app.js"></script>
+    const hashId = location.hash.replace('#', '');
+    const initial = SCREENS.find(s => s.id === hashId) || SCREENS[0];
+    selectScreen(initial);
+  </script>
 </body>
 </html>
