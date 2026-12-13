@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" fill="none">
+
+<rect width="1440" height="960" fill="#F8F8F8"/>
+
+
+  <!-- Left Dark Architectural Admin Rail -->
+  <g id="Admin_Sidebar">
+    <rect x="0" y="0" width="240" height="960" fill="#1B1B1B"/>
+    <rect x="28" y="28" width="28" height="28" fill="#A6A182"/>
+    <text x="68" y="46" fill="#FFFFFF" font-family="Lexend" font-size="15" font-weight="700" letter-spacing="1.5">SALE3D</text>
+    <text x="68" y="60" fill="#A6A182" font-family="Lexend" font-size="9" font-weight="600" letter-spacing="1">ADMIN CONSOLE</text>
+    <line x1="28" y1="88" x2="212" y2="88" stroke="#2E2E2E"/>
+    <rect x="0" y="128" width="240" height="40" fill="#2A2A2A"/><rect x="0" y="128" width="3" height="40" fill="#A6A182"/><text x="28" y="153" fill="#FFFFFF" font-family="Lexend" font-size="12.5" font-weight="600">Tổng quan &amp; Doanh thu</text><text x="28" y="197" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Kho 150.000 Model</text><text x="28" y="241" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Nhập hàng loạt CSV</text><text x="28" y="285" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Đơn hàng SePay / PayPal</text><text x="28" y="329" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Quản lý Gói thành viên</text><text x="28" y="373" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Blog &amp; SEO Sitemap</text><text x="28" y="417" fill="#999999" font-family="Lexend" font-size="12.5" font-weight="400">Cài đặt hệ thống</text>
+    <line x1="28" y1="860" x2="212" y2="860" stroke="#2E2E2E"/>
+    <text x="28" y="894" fill="#FFFFFF" font-family="Lexend" font-size="12" font-weight="600">Quản trị viên</text>
+    <text x="28" y="914" fill="#888888" font-family="Lexend" font-size="11">admin@sale3d.vn</text>
+  </g>
+
+  <!-- Main Workspace -->
+  <g id="Admin_Workspace">
+    <!-- Top Header Strip -->
+    <rect x="240" y="0" width="1200" height="76" fill="#FFFFFF"/>
+    <line x1="240" y1="76" x2="1440" y2="76" stroke="#E5E5E0"/>
+    <text x="280" y="45" fill="#1B1B1B" font-family="Lexend" font-size="19" font-weight="700">Tổng quan Doanh thu &amp; Nhập kho 150.000 Model</text>
+    <rect x="1040" y="20" width="160" height="36" fill="#F8F8F8" stroke="#D4D4CE"/>
+    <text x="1120" y="43" text-anchor="middle" fill="#1B1B1B" font-family="Lexend" font-size="12">Tháng 12 / 2026 ▾</text>
+    <rect x="1216" y="20" width="184" height="36" fill="#000000"/>
+    <text x="1308" y="43" text-anchor="middle" fill="#FFFFFF" font-family="Lexend" font-size="12" font-weight="600">+ Nhập CSV mới</text>
+
+    <!-- 4 Clean White KPI Cards with top 2px accent rule -->
+    <rect x="280" y="104" width="265" height="114" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <rect x="280" y="104" width="265" height="3" fill="#A6A182"/>
+    <text x="304" y="138" fill="#888888" font-family="Lexend" font-size="11.5" font-weight="600">DOANH THU THÁNG 12</text>
+    <text x="304" y="176" fill="#1B1B1B" font-family="Lexend" font-size="24" font-weight="700">84.500.000đ</text>
+    <text x="304" y="200" fill="#A6A182" font-family="Lexend" font-size="11.5" font-weight="600">+18.4% so với tháng 11</text>
+
+    <rect x="565" y="104" width="265" height="114" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <rect x="565" y="104" width="265" height="3" fill="#1B1B1B"/>
+    <text x="589" y="138" fill="#888888" font-family="Lexend" font-size="11.5" font-weight="600">ĐƠN HÀNG HÔM NAY</text>
+    <text x="589" y="176" fill="#1B1B1B" font-family="Lexend" font-size="24" font-weight="700">142 đơn</text>
+    <text x="589" y="200" fill="#555555" font-family="Lexend" font-size="11.5">SePay (118) · PayPal (24)</text>
+
+    <rect x="850" y="104" width="265" height="114" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <rect x="850" y="104" width="265" height="3" fill="#C69123"/>
+    <text x="874" y="138" fill="#888888" font-family="Lexend" font-size="11.5" font-weight="600">LƯỢT TẢI TRONG NGÀY</text>
+    <text x="874" y="176" fill="#1B1B1B" font-family="Lexend" font-size="24" font-weight="700">4,890 lượt</text>
+    <text x="874" y="200" fill="#555555" font-family="Lexend" font-size="11.5">FREE (3,120) · PRO (1,770)</text>
+
+    <rect x="1135" y="104" width="265" height="114" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <rect x="1135" y="104" width="265" height="3" fill="#1B1B1B"/>
+    <text x="1159" y="138" fill="#888888" font-family="Lexend" font-size="11.5" font-weight="600">TỔNG KHO LƯU TRỮ</text>
+    <text x="1159" y="176" fill="#1B1B1B" font-family="Lexend" font-size="24" font-weight="700">150,000</text>
+    <text x="1159" y="200" fill="#555555" font-family="Lexend" font-size="11.5">9.9 TB · Hetzner Storage Box</text>
+
+    <!-- Middle Row: 7/5 Split -->
+    <rect x="280" y="242" width="640" height="304" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <text x="308" y="278" fill="#1B1B1B" font-family="Lexend" font-size="14" font-weight="700">Biểu đồ Doanh thu 12 tháng (Triệu VNĐ)</text>
+    <text x="892" y="278" text-anchor="end" fill="#A6A182" font-family="Lexend" font-size="12" font-weight="600">Cao nhất: T12 (84.5tr)</text>
+    <line x1="308" y1="356" x2="892" y2="356" stroke="#E5E5E0" stroke-dasharray="3 3"/>
+    <line x1="308" y1="426" x2="892" y2="426" stroke="#E5E5E0" stroke-dasharray="3 3"/>
+    <line x1="308" y1="496" x2="892" y2="496" stroke="#D4D4CE"/>
+    <text x="308" y="352" fill="#888888" font-family="Lexend" font-size="10">90tr</text>
+    <text x="308" y="422" fill="#888888" font-family="Lexend" font-size="10">45tr</text>
+    <rect x="344" y="454" width="24" height="42" fill="#1B1B1B"/><text x="356" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T1</text><rect x="390" y="428" width="24" height="68" fill="#1B1B1B"/><text x="402" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T2</text><rect x="436" y="442" width="24" height="54" fill="#1B1B1B"/><text x="448" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T3</text><rect x="482" y="408" width="24" height="88" fill="#1B1B1B"/><text x="494" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T4</text><rect x="528" y="424" width="24" height="72" fill="#1B1B1B"/><text x="540" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T5</text><rect x="574" y="401" width="24" height="95" fill="#1B1B1B"/><text x="586" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T6</text><rect x="620" y="432" width="24" height="64" fill="#1B1B1B"/><text x="632" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T7</text><rect x="666" y="388" width="24" height="108" fill="#1B1B1B"/><text x="678" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T8</text><rect x="712" y="414" width="24" height="82" fill="#1B1B1B"/><text x="724" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T9</text><rect x="758" y="378" width="24" height="118" fill="#1B1B1B"/><text x="770" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T10</text><rect x="804" y="404" width="24" height="92" fill="#1B1B1B"/><text x="816" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T11</text><rect x="850" y="356" width="24" height="140" fill="#A6A182"/><text x="862" y="518" text-anchor="middle" fill="#888888" font-family="Lexend" font-size="10">T12</text>
+
+    <!-- CSV Background Job Monitor -->
+    <rect x="940" y="242" width="460" height="304" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <text x="968" y="278" fill="#1B1B1B" font-family="Lexend" font-size="14" font-weight="700">Nhập hàng loạt CSV (Chạy nền)</text>
+    <rect x="968" y="298" width="404" height="88" fill="#F8F8F8" stroke="#E5E5E0"/>
+    <text x="988" y="326" fill="#1B1B1B" font-family="Lexend" font-size="13" font-weight="600">batch_furniture_50k.csv</text>
+    <text x="1352" y="326" text-anchor="end" fill="#A6A182" font-family="Lexend" font-size="13" font-weight="700">84.3%</text>
+    <rect x="988" y="344" width="364" height="8" fill="#E5E5E0"/>
+    <rect x="988" y="344" width="307" height="8" fill="#A6A182"/>
+    <text x="988" y="372" fill="#888888" font-family="Lexend" font-size="11">42,150 / 50,000 dòng đã xử lý</text>
+
+    <text x="968" y="420" fill="#555555" font-family="Lexend" font-size="12.5">✓ Direct Upload thẳng lên Hetzner Storage Box</text>
+    <text x="968" y="448" fill="#555555" font-family="Lexend" font-size="12.5">✓ Tự động nén ảnh preview sang định dạng WebP</text>
+    <text x="968" y="476" fill="#555555" font-family="Lexend" font-size="12.5">✓ Đồng bộ chỉ mục tìm kiếm Meilisearch</text>
+    <rect x="968" y="496" width="164" height="34" fill="#1B1B1B"/>
+    <text x="1050" y="517" text-anchor="middle" fill="#FFFFFF" font-family="Lexend" font-size="11.5" font-weight="600">Xem nhật ký job</text>
+
+    <!-- Bottom Row: 7/5 Split -->
+    <rect x="280" y="570" width="640" height="350" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <text x="308" y="606" fill="#1B1B1B" font-family="Lexend" font-size="14" font-weight="700">Đơn hàng tự động gần nhất</text>
+    <line x1="280" y1="624" x2="920" y2="624" stroke="#E5E5E0"/>
+    <text x="308" y="652" fill="#888888" font-family="Lexend" font-size="11" font-weight="600">MÃ ĐƠN</text>
+    <text x="420" y="652" fill="#888888" font-family="Lexend" font-size="11" font-weight="600">KHÁCH HÀNG</text>
+    <text x="690" y="652" fill="#888888" font-family="Lexend" font-size="11" font-weight="600">SỐ TIỀN</text>
+    <text x="892" y="652" text-anchor="end" fill="#888888" font-family="Lexend" font-size="11" font-weight="600">KÊNH THANH TOÁN</text>
+    <line x1="308" y1="666" x2="892" y2="666" stroke="#E5E5E0"/>
+
+    <text x="308" y="700" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="600">#ORD-89421</text>
+    <text x="420" y="700" fill="#555555" font-family="Lexend" font-size="12.5">minhhoang.arch@gmail.com</text>
+    <text x="690" y="700" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="700">86.400đ</text>
+    <rect x="780" y="683" width="112" height="24" fill="#F2F2EF" stroke="#A6A182"/>
+    <text x="836" y="699" text-anchor="middle" fill="#1B1B1B" font-family="Lexend" font-size="11" font-weight="600">SePay · 1m12s</text>
+    <line x1="308" y1="720" x2="892" y2="720" stroke="#E5E5E0"/>
+
+    <text x="308" y="754" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="600">#ORD-89420</text>
+    <text x="420" y="754" fill="#555555" font-family="Lexend" font-size="12.5">studio.k@design.com</text>
+    <text x="690" y="754" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="700">$18.00</text>
+    <rect x="780" y="737" width="112" height="24" fill="#1B1B1B"/>
+    <text x="836" y="753" text-anchor="middle" fill="#FFFFFF" font-family="Lexend" font-size="11" font-weight="600">PayPal · Unlimited</text>
+    <line x1="308" y1="774" x2="892" y2="774" stroke="#E5E5E0"/>
+
+    <text x="308" y="808" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="600">#ORD-89419</text>
+    <text x="420" y="808" fill="#555555" font-family="Lexend" font-size="12.5">nam.interior@gmail.com</text>
+    <text x="690" y="808" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="700">350.000đ</text>
+    <rect x="780" y="791" width="112" height="24" fill="#F2F2EF" stroke="#A6A182"/>
+    <text x="836" y="807" text-anchor="middle" fill="#1B1B1B" font-family="Lexend" font-size="11" font-weight="600">SePay · Premium</text>
+    <line x1="308" y1="828" x2="892" y2="828" stroke="#E5E5E0"/>
+
+    <text x="308" y="862" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="600">#ORD-89418</text>
+    <text x="420" y="862" fill="#555555" font-family="Lexend" font-size="12.5">kien.arch@studio.vn</text>
+    <text x="690" y="862" fill="#1B1B1B" font-family="Lexend" font-size="12.5" font-weight="700">49.000đ</text>
+    <rect x="780" y="845" width="112" height="24" fill="#F2F2EF" stroke="#A6A182"/>
+    <text x="836" y="861" text-anchor="middle" fill="#1B1B1B" font-family="Lexend" font-size="11" font-weight="600">SePay · 54s</text>
+
+    <!-- Clean CSV Error Log Panel -->
+    <rect x="940" y="570" width="460" height="350" fill="#FFFFFF" stroke="#E5E5E0"/>
+    <text x="968" y="606" fill="#1B1B1B" font-family="Lexend" font-size="14" font-weight="700">Báo lỗi từng dòng CSV (3 dòng)</text>
+    <line x1="940" y1="624" x2="1400" y2="624" stroke="#E5E5E0"/>
+
+    <rect x="968" y="644" width="404" height="58" fill="#FDF8EE" stroke="#EED8A8"/>
+    <text x="984" y="668" fill="#C69123" font-family="Lexend" font-size="12" font-weight="700">Dòng #14,209 · Thiếu file gốc .zip</text>
+    <text x="984" y="688" fill="#555555" font-family="Lexend" font-size="11.5">/assets/sofa_092.zip không tồn tại trên kho</text>
+
+    <rect x="968" y="714" width="404" height="58" fill="#FDF8EE" stroke="#EED8A8"/>
+    <text x="984" y="738" fill="#C69123" font-family="Lexend" font-size="12" font-weight="700">Dòng #28,914 · Sai tên Render Engine</text>
+    <text x="984" y="758" fill="#555555" font-family="Lexend" font-size="11.5">Giá trị “Vray5” cần chuẩn hóa về “V-Ray”</text>
+
+    <rect x="968" y="784" width="404" height="58" fill="#FDF8EE" stroke="#EED8A8"/>
+    <text x="984" y="808" fill="#C69123" font-family="Lexend" font-size="12" font-weight="700">Dòng #39,002 · Ảnh preview 0 KB</text>
+    <text x="984" y="828" fill="#555555" font-family="Lexend" font-size="11.5">Không thể chuyển đổi WebP từ ảnh lỗi</text>
+
+    <rect x="968" y="860" width="404" height="40" fill="#000000"/>
+    <text x="1170" y="885" text-anchor="middle" fill="#FFFFFF" font-family="Lexend" font-size="12" font-weight="700" letter-spacing="1">CHẠY LẠI 3 DÒNG LỖI</text>
+  </g>
+</svg>

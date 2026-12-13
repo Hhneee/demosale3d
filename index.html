@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SALE3D â€” UI/UX Demo Showcase (150.000+ Model 3D)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; border-radius: 0 !important; }
+    body {
+      margin: 0;
+      background: #1B1B1B;
+      color: #FFFFFF;
+      font-family: 'Lexend', sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #000000;
+      border-bottom: 1px solid #2E2E2E;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: 1.5px;
+    }
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      background: #A6A182;
+      display: inline-block;
+    }
+    .tabs {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: #1B1B1B;
+      color: #CCCCCC;
+      border: 1px solid #2E2E2E;
+      padding: 8px 14px;
+      font-family: 'Lexend', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn:hover { border-color: #A6A182; color: #FFFFFF; }
+    .tab-btn.active {
+      background: #A6A182;
+      color: #FFFFFF;
+      border-color: #A6A182;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .dl-btn {
+      background: #C69123;
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 8px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .stage {
+      flex: 1;
+      padding: 24px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      background: #212121;
+    }
+    .frame-wrap {
+      width: 100%;
+      max-width: 1440px;
+      background: #F8F8F8;
+      border: 1px solid #333333;
+      overflow: hidden;
+    }
+    .frame-wrap svg {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark"></span>
+      <span>SALE3D Â· UI/UX DEMO</span>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="actions">
+      <a class="dl-btn" id="dlBtn" href="figma-svgs/01-homepage-lalita-studio.svg" download>Táº£i SVG cho Figma</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="frame-wrap" id="svgStage">
+      <img id="previewImg" src="figma-svgs/01-homepage-lalita-studio.svg" alt="SALE3D UI Preview" />
+    </div>
+  </main>
+
+  <script>
+    const SCREENS = [
+      { id: '01', label: '01. Trang chá»§', file: 'figma-svgs/01-homepage-lalita-studio.svg' },
+      { id: '02', label: '02. ThÆ° viá»‡n 150K', file: 'figma-svgs/02-catalog-filters.svg' },
+      { id: '03', label: '03. Chi tiáº¿t Model', file: 'figma-svgs/03-model-detail.svg' },
+      { id: '04', label: '04. TÃ i khoáº£n & Táº£i', file: 'figma-svgs/04-user-workspace-downloads.svg' },
+      { id: '05', label: '05. Giá» hÃ ng & SePay', file: 'figma-svgs/05-cart-checkout-sepay.svg' },
+      { id: '06', label: '06. GÃ³i thÃ nh viÃªn', file: 'figma-svgs/06-membership-plans.svg' },
+      { id: '07', label: '07. Admin & CSV', file: 'figma-svgs/07-admin-earnings-csv.svg' },
+    ];
+
+    const tabsEl = document.getElementById('tabs');
+    const stageEl = document.getElementById('svgStage');
+    const dlEl = document.getElementById('dlBtn');
+
+    async function selectScreen(s) {
+      dlEl.href = s.file;
+      dlEl.download = s.file.split('/').pop();
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.id === s.id);
+      });
+      history.replaceState(null, '', '#' + s.id);
+      try {
+        const res = await fetch(s.file);
+        const svgText = await res.text();
+        stageEl.innerHTML = svgText;
+      } catch {
+        stageEl.innerHTML = `<img src="${s.file}" alt="${s.label}" style="width:100%;height:auto;display:block;" />`;
+      }
+    }
+
+    SCREENS.forEach(s => {
+      const btn = document.createElement('button');
+      btn.className = 'tab-btn';
+      btn.dataset.id = s.id;
+      btn.textContent = s.label;
+      btn.onclick = () => selectScreen(s);
+      tabsEl.appendChild(btn);
+    });
+
+    const hashId = location.hash.replace('#', '');
+    const initial = SCREENS.find(s => s.id === hashId) || SCREENS[0];
+    selectScreen(initial);
+  </script>
+</body>
+</html>
+
