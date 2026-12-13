@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SALE3D â€” UI/UX Demo Showcase (150.000+ Model 3D)</title>
+  <title>SALE3D — UI/UX Demo Showcase (150.000+ Model 3D)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -17,6 +17,8 @@
       display: flex;
       flex-direction: column;
       min-height: 100vh;
+      user-select: none;
+      -webkit-user-select: none;
     }
     .topbar {
       position: sticky;
@@ -67,19 +69,13 @@
       color: #FFFFFF;
       border-color: #A6A182;
     }
-    .actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .dl-btn {
-      background: #C69123;
-      color: #FFFFFF;
-      text-decoration: none;
-      padding: 8px 14px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.5px;
+    .badge-preview {
+      border: 1px solid #2E2E2E;
+      color: #A6A182;
+      padding: 6px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
     }
     .stage {
       flex: 1;
@@ -95,50 +91,44 @@
       background: #F8F8F8;
       border: 1px solid #333333;
       overflow: hidden;
+      pointer-events: none;
     }
-    .frame-wrap svg {
+    .frame-wrap svg, .frame-wrap img {
       display: block;
       width: 100%;
       height: auto;
     }
   </style>
 </head>
-<body>
+<body oncontextmenu="return false;" ondragstart="return false;">
   <header class="topbar">
     <div class="brand">
       <span class="brand-mark"></span>
-      <span>SALE3D Â· UI/UX DEMO</span>
+      <span>SALE3D · UI/UX DEMO</span>
     </div>
     <nav class="tabs" id="tabs"></nav>
-    <div class="actions">
-      <a class="dl-btn" id="dlBtn" href="figma-svgs/01-homepage-lalita-studio.svg" download>Táº£i SVG cho Figma</a>
-    </div>
+    <div class="badge-preview">BẢN XEM TRƯỚC CHO KHÁCH HÀNG</div>
   </header>
 
   <main class="stage">
-    <div class="frame-wrap" id="svgStage">
-      <img id="previewImg" src="figma-svgs/01-homepage-lalita-studio.svg" alt="SALE3D UI Preview" />
-    </div>
+    <div class="frame-wrap" id="svgStage"></div>
   </main>
 
   <script>
     const SCREENS = [
-      { id: '01', label: '01. Trang chá»§', file: 'figma-svgs/01-homepage-lalita-studio.svg' },
-      { id: '02', label: '02. ThÆ° viá»‡n 150K', file: 'figma-svgs/02-catalog-filters.svg' },
-      { id: '03', label: '03. Chi tiáº¿t Model', file: 'figma-svgs/03-model-detail.svg' },
-      { id: '04', label: '04. TÃ i khoáº£n & Táº£i', file: 'figma-svgs/04-user-workspace-downloads.svg' },
-      { id: '05', label: '05. Giá» hÃ ng & SePay', file: 'figma-svgs/05-cart-checkout-sepay.svg' },
-      { id: '06', label: '06. GÃ³i thÃ nh viÃªn', file: 'figma-svgs/06-membership-plans.svg' },
+      { id: '01', label: '01. Trang chủ', file: 'figma-svgs/01-homepage-lalita-studio.svg' },
+      { id: '02', label: '02. Thư viện 150K', file: 'figma-svgs/02-catalog-filters.svg' },
+      { id: '03', label: '03. Chi tiết Model', file: 'figma-svgs/03-model-detail.svg' },
+      { id: '04', label: '04. Tài khoản & Tải', file: 'figma-svgs/04-user-workspace-downloads.svg' },
+      { id: '05', label: '05. Giỏ hàng & SePay', file: 'figma-svgs/05-cart-checkout-sepay.svg' },
+      { id: '06', label: '06. Gói thành viên', file: 'figma-svgs/06-membership-plans.svg' },
       { id: '07', label: '07. Admin & CSV', file: 'figma-svgs/07-admin-earnings-csv.svg' },
     ];
 
     const tabsEl = document.getElementById('tabs');
     const stageEl = document.getElementById('svgStage');
-    const dlEl = document.getElementById('dlBtn');
 
     async function selectScreen(s) {
-      dlEl.href = s.file;
-      dlEl.download = s.file.split('/').pop();
       document.querySelectorAll('.tab-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.id === s.id);
       });
@@ -148,7 +138,7 @@
         const svgText = await res.text();
         stageEl.innerHTML = svgText;
       } catch {
-        stageEl.innerHTML = `<img src="${s.file}" alt="${s.label}" style="width:100%;height:auto;display:block;" />`;
+        stageEl.innerHTML = `<img src="${s.file}" alt="${s.label}" />`;
       }
     }
 
@@ -167,4 +157,3 @@
   </script>
 </body>
 </html>
-
